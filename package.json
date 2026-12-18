@@ -1,0 +1,11 @@
+{
+  "name": "garage",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "node scripts/serve.js",
+    "icons": "node scripts/icons.js",
+    "smoke": "node scripts/browser-smoke.js"
+  }
+}
